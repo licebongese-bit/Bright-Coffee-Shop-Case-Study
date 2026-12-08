@@ -13,6 +13,7 @@ This project focuses on analysing Bright Coffee Shop's sales data to identify sa
 ## Tools & Technologies
 - **Databricks** – Data processing and transformation.
 - **SQL** – Data querying, calculations and analysis.
+- [View SQL Script](https://github.com/licebongese-bit/Bright-Coffee-Shop-Case-Study/blob/main/Data%20Processing/BrightCoffee_Script.sql)
 - **Microsoft Excel** – Data analysis, pivot tables and visualisations.
 - **Miro** – Project planning and data flow architecture.
 
